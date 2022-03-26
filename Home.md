@@ -27,7 +27,7 @@
 ## 4. How to merge branch?
 *본 항목은 `Github Desktop`을 기준으로 작성되었습니다*  
 4-1. 먼저 `Current Branch` 탭을 클릭하여 `Choose a branch to merge into [your branch name]`를 선택합니다.  
-4-2. `Create a merge commit`을 선택하여 합칩니다.
-4-3. 기존의 있는 파일 중 코드가 변경된 경우 어떤 것을 가져갈지 선택할 수 있으므로 `vscode`와 같은 에디터로 파일을 열어 편집합니다.
+4-2. `Create a merge commit`을 선택하여 합칩니다.  
+4-3. 기존의 있는 파일 중 코드가 변경된 경우 어떤 것을 가져갈지 선택할 수 있으므로 `vscode`와 같은 에디터로 파일을 열어 편집합니다.  
 
 

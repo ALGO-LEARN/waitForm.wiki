@@ -1,7 +1,8 @@
-# Contents
+## Contents
 1. [How to create projects?](#1.-how-to-create-projects?)
 2. [How to create issue?](#2.-how-to-create-issue?)
 3. [How to create branch?](#3.-how-to-create-branch?)
+4. [How to merge branch?](#4.-how-to-merge-branch?)
 
 ## 1. How to create projects?
 1-1. `Projects` 탭으로 이동합니다.  
@@ -23,5 +24,10 @@
 3-3. `⚙️`를 눌러 기존의 브렌치와 연동하거나, 새 브렌치를 만듭니다.  
 3-4. 브렌치 이름과 옵션을 선택한 후 `Create branch`를 눌러 브렌치를 생성합니다.  
 
+## 4. How to merge branch?
+*본 항목은 `Github Desktop`을 기준으로 작성되었습니다*  
+4-1. 먼저 `Current Branch` 탭을 클릭하여 `Choose a branch to merge into [your branch name]`를 선택합니다.  
+4-2. `Create a merge commit`을 선택하여 합칩니다.
+4-3. 기존의 있는 파일 중 코드가 변경된 경우 어떤 것을 가져갈지 선택할 수 있으므로 `vscode`와 같은 에디터로 파일을 열어 편집합니다.
 
 

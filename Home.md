@@ -1,8 +1,8 @@
-## Contents
-1. [How to create projects?](#1.-how-to-create-projects?)
-2. [How to create issue?](#2.-how-to-create-issue?)
-3. [How to create branch?](#3.-how-to-create-branch?)
-4. [How to merge branch?](#4.-how-to-merge-branch?)
+## Contents
+1. [How to create projects?](#1-how-to-create-projects)
+2. [How to create issue?](#2-how-to-create-issue)
+3. [How to create branch?](#3-how-to-create-branch)
+4. [How to merge branch?](#4-how-to-merge-branch)
 
 ## 1. How to create projects?
 1-1. `Projects` 탭으로 이동합니다.  
